@@ -142,5 +142,9 @@ Tabel utama: `users`, `games`, `products`, `customers`, `orders`, `order_items`.
 | Muhammad Yunus Priatna | 10124184 |
 
 ### Pembagian Kontribusi
-- **Alexis:** [isi bagian yang benar-benar dikerjakan, misalnya setup Laravel, autentikasi, middleware/Gate role, seeder, layout, dashboard, CRUD Game dan Produk].
-- **Muhammad Yunus:** [isi bagian yang benar-benar dikerjakan, misalnya CRUD Pelanggan, modul Pesanan, validasi, filter dan pagination, pengujian, dokumentasi].
+- **Alexis:**
+Setup Laravel dan autentikasi (login/logout dengan laravel/ui), middleware auth, Gate admin dan role pengguna,Migration, model, controller, view, dan CRUD Game dan Produk (validasi harga, nama unik per game, penghapusan ditolak jika sudah dipesan),Layout (layouts/app), dashboard, dan CSS Seeder UserSeeder dan GameSeeder,Feature test hak akses (AccessControlTest).
+
+- **Muhammad Yunus:** 
+Migration dan model Pelanggan, Pesanan, dan Item Pesanan, beserta relasi Eloquent,CRUD Pelanggan (validasi email unik dan nomor HP, pencarian, pagination),Modul Pesanan (pembuatan dengan banyak item dalam DB::transaction, kode otomatis, filter status, ubah status, hapus),Seeder CustomerSeeder dan OrderSeeder,README.md, .env.example, dan konfigurasi Sanctum
+
